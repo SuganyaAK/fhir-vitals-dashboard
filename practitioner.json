@@ -1,0 +1,26 @@
+{
+    "resourceType": "Practitioner",
+    "identifer":[
+        {
+            "use":"official",
+            "value":"12456"
+        }
+    ],
+    "active":"true",
+    "name":[
+        {
+            "use":"official",
+            "family":"Sambasivan",
+            "given":"Arunkumar"
+
+        }
+    ],
+    "telecom":[
+        {
+            "system":"phone",
+            "value":"437-566-3569"
+
+        }
+    ],
+    "gender": "male"
+}
