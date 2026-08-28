@@ -53,16 +53,11 @@
             "name":{
                 "given": "Mohana"
             }
-        },
-        {
-            "organization":{
-                "reference": "organization/12345"
-            }
         }
     ],
     "generalPractitioner":[
         {
-          "reference": "Practitioner/45678"   
+          "reference": "Practitioner/137610953"   
         }
     ]
 
