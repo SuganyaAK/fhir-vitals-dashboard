@@ -32,4 +32,4 @@ jobs:
       - name: Check scripts compile
         run: |
           python -m py_compile upload_fhir_resources.py
-          python -m py_compile update_observation_workflow.py
+          python -m py_compile update_observation_data.py
