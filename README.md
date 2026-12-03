@@ -19,7 +19,7 @@ The workflow consists of two parts:
 ├── practitioner.json                 # Local Practitioner JSON file
 ├── observation.json                  # Local Observation JSON file
 ├── upload_fhir_resources.py          # Posts initial resources to FHIR server
-├── update_observation_workflow.py    # Links IDs and posts Observation resource
+├── update_observation_data.py    # Links IDs and posts Observation resource
 └── README.md
 ```
 
@@ -47,10 +47,10 @@ Output: Note down the printed Patient ID and Practitioner ID if posted.
 Step 2: Link References and Post Observation
 
 ```python3
-python update_observation_workflow.py
+python update_observation_data.py
 ```
 
-Run `update_observation_workflow.py` with your assigned patient_id and practitioner_id variables:
+Run `update_observation_data.py` with your assigned patient_id and practitioner_id variables:
 
 What happens:
 
